@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PT WELSPRO INSPIRASI UTAMA – Solusi Profesional & Inovatif</title>
+
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <style>
+        /* ----- RESET & BASE ----- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1e2a36;
+            background: #fafbfc;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ----- BUTTONS ----- */
+        .btn {
+            display: inline-block;
+            padding: 14px 40px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        .btn-primary {
+            background: #e67e22;
+            color: #fff;
+            box-shadow: 0 6px 18px rgba(230, 126, 34, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: #d35400;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(230, 126, 34, 0.45);
+        }
+
+        .btn-outline-light {
+            background: transparent;
+            color: #fff;
+            border: 2px solid #fff;
+        }
+
+        .btn-outline-light:hover {
+            background: #fff;
+            color: #1a2a3a;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: #1a2a3a;
+            color: #fff;
+            border: 2px solid #1a2a3a;
+        }
+
+        .btn-secondary:hover {
+            background: #2c4054;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(26, 42, 58, 0.3);
+        }
+
+        /* ----- NAVIGATION ----- */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: all 0.3s ease;
+            background: rgba(26, 42, 58, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+            color: #fff;
+        }
+
+        .logo span {
+            color: #e67e22;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.85);
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #e67e22;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: #e67e22;
+        }
+
+        .nav-links .btn {
+            padding: 10px 28px;
+            font-size: 0.85rem;
+            background: #e67e22;
+            color: #fff;
+            border: none;
+            box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+        }
+
+        .nav-links .btn:hover {
+            background: #d35400;
+            transform: translateY(-2px);
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.6rem;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        /* ----- HERO ----- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: #1a2a3a;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1600&q=80') no-repeat center/cover;
+            opacity: 0.35;
+            pointer-events: none;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.6rem;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 16px;
+            color: #fff;
+        }
+
+        .hero-content h1 .highlight {
+            color: #e67e22;
+            position: relative;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 500px;
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 520px;
+            border-radius: 8px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            object-fit: cover;
+            aspect-ratio: 4/3;
+            transition: transform 0.5s ease;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-image img:hover {
+            transform: scale(1.02);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .hero-stats .stat h3 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #e67e22;
+        }
+
+        .hero-stats .stat p {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 2px;
+        }
+
+        /* ----- SECTION TITLES ----- */
+        .section-title {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .section-title h2 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            color: #1a2a3a;
+        }
+
+        .section-title h2 span {
+            color: #e67e22;
+        }
+
+        .section-title p {
+            color: #5a6a7a;
+            max-width: 600px;
+            margin: 12px auto 0;
+            font-size: 1.05rem;
+        }
+
+        /* ----- ABOUT ----- */
+        .about {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .about .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+
+        .about-content h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #1a2a3a;
+        }
+
+        .about-content h3 span {
+            color: #e67e22;
+        }
+
+        .about-content p {
+            color: #3a4a5a;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 24px;
+            margin-top: 24px;
+        }
+
+        .about-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+            color: #1a2a3a;
+        }
+
+        .about-features li i {
+            color: #e67e22;
+            font-size: 1.2rem;
+            width: 28px;
+        }
+
+        /* ----- SERVICES ----- */
+        .services {
+            padding: 100px 0;
+            background: #f4f7fa;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 40px 28px;
+            border-radius: 8px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+            transition: all 0.4s ease;
+            border-bottom: 4px solid transparent;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+            border-bottom-color: #e67e22;
+        }
+
+        .service-card .icon {
+            font-size: 3rem;
+            color: #e67e22;
+            margin-bottom: 20px;
+        }
+
+        .service-card h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #1a2a3a;
+        }
+
+        .service-card p {
+            color: #5a6a7a;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ----- ADVANTAGES (Keunggulan) ----- */
+        .advantages {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 40px;
+        }
+
+        .advantage-item {
+            text-align: center;
+            padding: 36px 24px;
+            border-radius: 8px;
+            background: #fafbfc;
+            transition: all 0.3s ease;
+            border: 1px solid #eaeef2;
+        }
+
+        .advantage-item:hover {
+            background: #fff;
+            border-color: #e67e22;
+            box-shadow: 0 12px 36px rgba(230, 126, 34, 0.08);
+            transform: translateY(-6px);
+        }
+
+        .advantage-item .icon {
+            font-size: 2.6rem;
+            color: #e67e22;
+            margin-bottom: 16px;
+        }
+
+        .advantage-item h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #1a2a3a;
+        }
+
+        .advantage-item p {
+            color: #5a6a7a;
+            font-size: 0.95rem;
+        }
+
+        /* ----- TESTIMONIALS ----- */
+        .testimonials {
+            padding: 80px 0;
+            background: #f4f7fa;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 32px;
+        }
+
+        .testimonial-card {
+            background: #fff;
+            padding: 32px 28px;
+            border-radius: 8px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+            border-left: 4px solid #e67e22;
+        }
+
+        .testimonial-card .stars {
+            color: #f5b342;
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .testimonial-card blockquote {
+            font-style: italic;
+            color: #2a3a4a;
+            margin-bottom: 14px;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-card .author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .testimonial-card .author img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .testimonial-card .author .name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #1a2a3a;
+        }
+
+        .testimonial-card .author .role {
+            font-size: 0.8rem;
+            color: #7a8a9a;
+        }
+
+        /* ----- CTA ----- */
+        .cta {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #1a2a3a 0%, #2c4054 100%);
+            color: #fff;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .cta h2 span {
+            color: #e67e22;
+        }
+
+        .cta p {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            max-width: 540px;
+            margin: 0 auto 32px;
+        }
+
+        .cta .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* ----- FOOTER ----- */
+        .footer {
+            background: #0f1a24;
+            color: #b0c0ce;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 12px;
+        }
+
+        .footer-brand h3 span {
+            color: #e67e22;
+        }
+
+        .footer-brand p {
+            max-width: 300px;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            opacity: 0.8;
+        }
+
+        .footer h4 {
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer ul li a {
+            transition: color 0.3s ease;
+            opacity: 0.8;
+        }
+
+        .footer ul li a:hover {
+            color: #e67e22;
+            opacity: 1;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        .footer-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.06);
+            color: #b0c0ce;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            background: #e67e22;
+            color: #fff;
+            transform: translateY(-4px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 24px;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 1024px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero-image img {
+                max-width: 440px;
+            }
+
+            .about .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .about-features {
+                justify-content: center;
+            }
+
+            .about-features li {
+                justify-content: center;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                background: #1a2a3a;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                padding: 24px;
+                gap: 16px;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 2.6rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .about .container {
+                gap: 32px;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .hero-stats {
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .hero-image img {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .advantages-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">WELSPRO<span>INSPIRASI</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#advantages">Keunggulan</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#cta" class="btn">Hubungi</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>
+                    Solusi <span class="highlight">Profesional</span><br />
+                    Untuk <span class="highlight">Masa Depan</span>
+                </h1>
+                <p>
+                    PT WELSPRO INSPIRASI UTAMA hadir sebagai mitra terpercaya dalam
+                    jasa konstruksi, fabrikasi logam, dan konsultasi teknis untuk
+                    mendukung proyek Anda dengan standar tertinggi.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Jelajahi Layanan</a>
+                    <a href="#about" class="btn btn-outline-light">Tentang Kami</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>12+</h3>
+                        <p>Tahun Pengalaman</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100+</h3>
+                        <p>Proyek Selesai</p>
+                    </div>
+                    <div class="stat">
+                        <h3>98%</h3>
+                        <p>Kepuasan Klien</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=800&q=80" alt="Proyek konstruksi dan fabrikasi PT WELSPRO" loading="lazy" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== ABOUT ====== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&q=80" alt="Tim profesional PT WELSPRO" loading="lazy" />
+            </div>
+            <div class="about-content">
+                <h3>Tentang <span>PT WELSPRO INSPIRASI UTAMA</span></h3>
+                <p>
+                    Didirikan pada tahun 2014, kami adalah perusahaan yang bergerak di
+                    bidang jasa konstruksi, fabrikasi logam, dan konsultasi teknis.
+                    Dengan tenaga ahli bersertifikasi dan pengalaman luas, kami
+                    berkomitmen memberikan solusi inovatif dan tepat guna.
+                </p>
+                <p>
+                    Kami mengutamakan keselamatan, kualitas, dan kepuasan klien dalam
+                    setiap proyek. Dari perencanaan hingga eksekusi, PT WELSPRO
+                    INSPIRASI UTAMA selalu mengedepankan profesionalisme.
+                </p>
+                <ul class="about-features">
+                    <li><i class="fas fa-certificate"></i> Sertifikasi ISO &amp; K3</li>
+                    <li><i class="fas fa-users"></i> Tim Berpengalaman</li>
+                    <li><i class="fas fa-tools"></i> Peralatan Modern</li>
+                    <li><i class="fas fa-clock"></i> Tepat Waktu</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== SERVICES ====== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Layanan <span>Kami</span></h2>
+                <p>Berbagai solusi profesional untuk kebutuhan industri dan konstruksi Anda</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-hard-hat"></i></div>
+                    <h4>Konstruksi</h4>
+                    <p>Pembangunan gedung, infrastruktur, dan proyek sipil dengan manajemen mutu terbaik.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-welding"></i></div>
+                    <h4>Fabrikasi Logam</h4>
+                    <p>Pengerjaan besi, baja, dan logam lainnya untuk kebutuhan industri dan bangunan.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>Konsultasi Teknis</h4>
+                    <p>Analisis, perencanaan, dan rekomendasi teknis untuk meningkatkan efisiensi proyek.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-helmet-safety"></i></div>
+                    <h4>Manajemen K3</h4>
+                    <p>Implementasi keselamatan dan kesehatan kerja sesuai standar nasional &amp; internasional.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== ADVANTAGES ====== -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mengapa <span>Memilih Kami</span></h2>
+                <p>Keunggulan yang membedakan PT WELSPRO INSPIRASI UTAMA dari yang lain</p>
+            </div>
+            <div class="advantages-grid">
+
+                <div class="advantage-item">
+                    <div class="icon"><i class="fas fa-medal"></i></div>
+                    <h4>Kualitas Terjamin</h4>
+                    <p>Setiap pekerjaan melalui pengawasan ketat dan material berkualitas tinggi.</p>
+                </div>
+
+                <div class="advantage-item">
+                    <div class="icon"><i class="fas fa-handshake"></i></div>
+                    <h4>Pendekatan Kolaboratif</h4>
+                    <p>Kami bekerja sama erat dengan klien untuk memastikan hasil sesuai harapan.</p>
+                </div>
+
+                <div class="advantage-item">
+                    <div class="icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4>Keamanan &amp; Kepatuhan</h4>
+                    <p>Patuh terhadap regulasi dan standar keselamatan yang berlaku.</p>
+                </div>
+
+                <div class="advantage-item">
+                    <div class="icon"><i class="fas fa-headset"></i></div>
+                    <h4>Dukungan 24/7</h4>
+                    <p>Tim kami siap membantu Anda kapanpun, dari tahap awal hingga purna proyek.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Apa Kata <span>Klien</span></h2>
+                <p>Ulasan dari mitra dan klien yang telah menggunakan layanan kami</p>
+            </div>
+            <div class="testimonial-grid">
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "PT WELSPRO berhasil menyelesaikan proyek fabrikasi kami tepat waktu dan dengan kualitas yang luar biasa. Sangat profesional!"
+                    </blockquote>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Andi" loading="lazy" />
+                        <div>
+                            <div class="name">Andi Wijaya</div>
+                            <div class="role">Direktur Utama, PT Bina Karya</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Tim konsultasi teknis dari WELSPRO sangat membantu dalam merancang ulang sistem struktur gedung kami. Rekomendasi mereka tepat sasaran."
+                    </blockquote>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Sari" loading="lazy" />
+                        <div>
+                            <div class="name">Sari Dewi</div>
+                            <div class="role">Manajer Proyek, PT Graha Sukses</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Pelayanan K3 yang diberikan WELSPRO sangat komprehensif. Kami merasa aman dan nyaman selama pengerjaan proyek."
+                    </blockquote>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="Budi" loading="lazy" />
+                        <div>
+                            <div class="name">Budi Santoso</div>
+                            <div class="role">Supervisor, PT Megah Utama</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CTA ====== -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <h2>Butuh <span>Solusi</span> untuk Proyek Anda?</h2>
+            <p>Hubungi tim kami sekarang dan dapatkan konsultasi gratis untuk kebutuhan konstruksi, fabrikasi, atau konsultasi teknis.</p>
+            <div class="btn-group">
+                <a href="#" class="btn btn-primary"><i class="fas fa-phone-alt" style="margin-right:10px;"></i> +62 812 3456 7890</a>
+                <a href="#" class="btn btn-outline-light"><i class="fas fa-envelope" style="margin-right:10px;"></i> kirim pesan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>WELSPRO<span>INSPIRASI</span></h3>
+                    <p>
+                        PT WELSPRO INSPIRASI UTAMA — solusi profesional untuk konstruksi,
+                        fabrikasi logam, dan konsultasi teknis yang inovatif.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#services">Konstruksi</a></li>
+                        <li><a href="#services">Fabrikasi Logam</a></li>
+                        <li><a href="#services">Konsultasi Teknis</a></li>
+                        <li><a href="#services">Manajemen K3</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Sertifikat</a></li>
+                        <li><a href="#">Mitra</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-map-pin" style="width:20px; color:#e67e22;"></i> Jl. Industri No. 45, Jakarta</li>
+                        <li><i class="fas fa-phone" style="width:20px; color:#e67e22;"></i> (021) 9876-5432</li>
+                        <li><i class="fas fa-envelope" style="width:20px; color:#e67e22;"></i> info@welspro.co.id</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 PT WELSPRO INSPIRASI UTAMA. Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ====== JAVASCRIPT ====== -->
+    <script>
+        // Hamburger toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+            const icon = hamburger.querySelector('i');
+            if (navLinks.classList.contains('open')) {
+                icon.className = 'fas fa-times';
+            } else {
+                icon.className = 'fas fa-bars';
+            }
+        });
+
+        // Close nav on link click (mobile)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                const icon = hamburger.querySelector('i');
+                icon.className = 'fas fa-bars';
+            });
+        });
+
+        // Active link highlight on scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinkItems = document.querySelectorAll('.nav-links a:not(.btn)');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinkItems.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.style.background = 'rgba(26, 42, 58, 0.96)';
+                navbar.style.boxShadow = '0 4px 24px rgba(0,0,0,0.2)';
+            } else {
+                navbar.style.background = 'rgba(26, 42, 58, 0.92)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        console.log('PT WELSPRO INSPIRASI UTAMA — Landing Page siap!');
+    </script>
+
+</body>
+</html>
